@@ -3,6 +3,8 @@
 .idea
 
 # Generated files
+build/
+CmakeFiles/
 *.pyc
 *.hi
 
@@ -12,3 +14,6 @@
 
 # Data
 *.txt
+
+# Exceptions
+!CMakeLists.txt
