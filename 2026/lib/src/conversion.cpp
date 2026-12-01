@@ -1,3 +1,6 @@
+#include <iostream>
+#include <fstream>
+
 #include "conversion.hpp"
 
 int Converter::str2Int(string str) {

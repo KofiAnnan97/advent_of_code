@@ -16,5 +16,5 @@ cmake --build build
 
 ## Run
 ```pwsh
-.\day_<num>.exe 
+.\build\day_<num>.exe 
 ```
