@@ -9,9 +9,16 @@ add_library(COMMON_LIB ${COMMON_SOURCES})
 target_include_directories(COMMON_LIB PUBLIC
     "${CMAKE_CURRENT_SOURCE_DIR}/lib/include"
 )
+###################
+# Day Executables #
+###################
 
-# Day Executables
 add_executable(day_01 
     "${CMAKE_CURRENT_SOURCE_DIR}/days/src/d01.cpp"
 )
 target_link_libraries(day_01 PRIVATE COMMON_LIB)
+
+add_executable(day_02 
+    "${CMAKE_CURRENT_SOURCE_DIR}/days/src/d02.cpp"
+)
+target_link_libraries(day_02 PRIVATE COMMON_LIB)

@@ -37,6 +37,8 @@ long part_b(vector<string>& lines) {
 }
 
 int main() {
+     Input::printTitle("Day 1: Dusty Shed");
+
     // Part A
     vector<string> lines = Input::getLines(".\\data\\01.txt");
     long resulta =  part_a(lines);
