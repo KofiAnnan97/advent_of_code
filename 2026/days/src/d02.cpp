@@ -6,8 +6,6 @@
 #include "input.hpp"
 #include "conversion.hpp"
 
-const int MAX_DISTANCE = 6;
-
 int traverse(string line, string series) {
     if(line.empty()) {
         return 0;
