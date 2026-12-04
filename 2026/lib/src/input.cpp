@@ -29,10 +29,3 @@ vector<string> Input::parseLineWithDelimiter(string line, string delimiter) {
     segments.push_back(line); // Add the last segment
     return segments;
 }
-
-void Input::printTitle(string title) {
-    int width = title.length() + 4;
-    cout << "+" << string(width-2, '-') << "+" << endl;
-    cout << "| " << title << " |" << endl;
-    cout << "+" << string(width-2, '-') << "+" << endl;
-}

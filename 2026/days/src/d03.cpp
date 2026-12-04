@@ -3,6 +3,7 @@
 
 #include "input.hpp"
 #include "conversion.hpp"
+#include "logger.hpp"
 
 const char TREE = '#';
 
@@ -88,7 +89,7 @@ int part_b (vector<string> lines) {
 }
 
 int main() {
-    Input::printTitle("Day 3: Foggy Forest");
+    Logger::printTitle("Day 3: Foggy Forest");
 
     // Part A
     vector<string> lines = Input::getLines(".\\data\\03.txt");

@@ -5,6 +5,7 @@
 
 #include "input.hpp"
 #include "conversion.hpp"
+#include "logger.hpp"
 
 int traverse(string line, string series) {
     if(line.empty()) {
@@ -71,7 +72,7 @@ int part_b (string line, string series) {
 }
 
 int main() {
-    Input::printTitle("Day 2: Fulminating Farmland");
+    Logger::printTitle("Day 2: Fulminating Farmland");
     string series = "roygbv"; 
 
     // Part A

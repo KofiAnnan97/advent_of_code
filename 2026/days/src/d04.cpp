@@ -5,6 +5,7 @@
 
 #include "input.hpp"
 #include "conversion.hpp"
+#include "logger.hpp"
 
 const char CORRUPTED = '?';
 
@@ -77,7 +78,7 @@ int part_b (vector<string> lines) {
 }
 
 int main() {
-    Input::printTitle("Day 4: Perilous Pier");
+    Logger::printTitle("Day 4: Perilous Pier");
 
     // Part A
     vector<string> lines = Input::getLines(".\\data\\04.txt");

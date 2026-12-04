@@ -5,6 +5,7 @@
 
 #include "input.hpp"
 #include "conversion.hpp"
+#include "logger.hpp"
 
 std::unordered_map<long, int> getCounts(vector<string> lines) {
     std::unordered_map<long, int> counts;
@@ -37,7 +38,7 @@ long part_b(vector<string>& lines) {
 }
 
 int main() {
-     Input::printTitle("Day 1: Dusty Shed");
+     Logger::printTitle("Day 1: Dusty Shed");
 
     // Part A
     vector<string> lines = Input::getLines(".\\data\\01.txt");
