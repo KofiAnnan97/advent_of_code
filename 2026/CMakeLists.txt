@@ -27,3 +27,8 @@ add_executable(day_03
     "${CMAKE_CURRENT_SOURCE_DIR}/days/src/d03.cpp"
 )
 target_link_libraries(day_03 PRIVATE COMMON_LIB)
+
+add_executable(day_04
+    "${CMAKE_CURRENT_SOURCE_DIR}/days/src/d04.cpp"
+)
+target_link_libraries(day_04 PRIVATE COMMON_LIB)
