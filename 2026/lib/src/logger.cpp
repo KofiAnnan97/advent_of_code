@@ -14,3 +14,11 @@ void Logger::printVector(vector<string> data) {
         cout << d << endl;
     }
 }
+
+void Logger::printVector(vector<int> data) {
+    cout << "{ ";
+    for(int d: data) {
+        cout << d << " ";
+    }
+    cout << "}\n";
+}
