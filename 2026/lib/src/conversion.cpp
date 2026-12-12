@@ -50,3 +50,15 @@ long Converter::str2Long(string str) {
         return 0;
     }
 }
+
+long long Converter::str2LL(string str) {
+    try {
+        return stoll(str);
+    } catch (const invalid_argument& e) {
+        cerr << "Invalid argument: " << e.what() << endl;
+        return 0;
+    } catch (const out_of_range& e) {
+        cerr << "Out of range: " << e.what() << endl;
+        return 0;
+    }
+}
